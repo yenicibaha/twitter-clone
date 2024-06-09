@@ -37,5 +37,6 @@ npm install dotenv --save-dev
 id:
 
 MONGO = <your MongoDB connection string>
+JWT=<a long random string>
 
 
