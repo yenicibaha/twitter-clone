@@ -2,7 +2,7 @@ TECHNOLOGIES
 ---------------
 Frontend -> React
 
-Backend -> Node.js
+Backend -> Node.js, Express.js, bcrpyt, cookie-parser
 
 Database -> MongoDB
 
@@ -29,3 +29,14 @@ nodemon
 
 2)
 npm install dotenv --save-dev
+
+.env
+----------------
+.env file connects app to the database. So create a .env file in the 'server' folder and add the id in below into the .env file.
+
+id:
+
+MONGO = <your MongoDB connection string>
+JWT=<a long random string>
+
+
